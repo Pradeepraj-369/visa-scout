@@ -1,0 +1,35 @@
+.visa-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 8px;
+    margin-left: 8px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto;
+    z-index: 9999;
+    vertical-align: middle;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.visa-badge-yes {
+    background-color: #d1fae5; /* Light Green */
+    color: #065f46; /* Dark Green Text */
+    border: 1px solid #34d399;
+}
+
+.visa-badge-no {
+    background-color: #f3f4f6; /* Light Grey */
+    color: #6b7280; /* Dark Grey Text */
+    border: 1px solid #d1d5db;
+}
+
+/* Animation to make it pop */
+.visa-badge {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(2px); }
+    to { opacity: 1; transform: translateY(0); }
+}
